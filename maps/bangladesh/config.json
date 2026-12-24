@@ -1,0 +1,53 @@
+{
+  "name": "Bangladesh: Dhanmondi, Dhaka",
+  "drivingSide": "left",
+  "attribution": { "text": "© OpenStreetMap contributors", "url": "https://www.openstreetmap.org/copyright" },
+  "colors": { "sky": "#cfdde4", "skyTop": "#5f93c7", "footpath": "#b3a999", "kerb": "#d8d2c4", "ground": "#8f8674", "road": "#4a4c50", "path": "#a39a88", "line": "#e8e4d4", "water": "#4f7f8c", "park": "#5f8a4a" },
+  "roads": {
+    "trunk": { "width": 14, "centerLine": true },
+    "primary": { "width": 14, "centerLine": true },
+    "secondary": { "width": 12, "centerLine": true },
+    "tertiary": { "width": 10, "centerLine": true },
+    "residential": { "width": 7 },
+    "living_street": { "width": 6 },
+    "service": { "width": 4 },
+    "path": { "width": 2 },
+    "default": { "width": 6 }
+  },
+  "buildings": {
+    "floorHeight": 3.1,
+    "levels": [4, 7],
+    "rooftopTanks": 0.6,
+    "styles": [
+      { "texture": "textures/facade-cream.svg", "bayWidth": 3.4, "roof": "#9d958a" },
+      { "texture": "textures/facade-brick.svg", "bayWidth": 3.2, "roof": "#87766c" },
+      { "texture": "textures/facade-white.svg", "bayWidth": 3.6, "roof": "#a8a8a4" },
+      { "texture": "textures/facade-green.svg", "bayWidth": 3.3, "roof": "#8d9488" }
+    ]
+  },
+  "footpaths": ["trunk", "primary", "secondary", "tertiary", "residential", "living_street"],
+  "shops": { "texture": "textures/shops.svg", "count": 4, "share": 0.65 },
+  "trees": { "roads": ["secondary", "tertiary", "residential"], "every": 26, "types": ["broadleaf", "broadleaf", "palm"], "parkSpacing": 13 },
+  "lamps": { "roads": ["trunk", "primary", "secondary", "tertiary"], "every": 45 },
+  "drains": [
+    { "p": [-310, -210, -264, -321], "width": 3 },
+    { "p": [150, -280, 196, -169], "width": 3 },
+    { "p": [160, -120, 245, -205], "width": 3 }
+  ],
+  "traffic": {
+    "roads": ["trunk", "primary", "secondary", "tertiary", "residential", "living_street"],
+    "mix": { "car": 38, "bike": 24, "cng": 18, "rickshaw": 16, "bus": 4 }
+  },
+  "lights": { "major": ["trunk", "primary", "secondary", "tertiary"], "max": 8, "spacing": 110 },
+  "signs": [
+    { "image": "signs/speed-30.svg", "roads": ["secondary", "tertiary", "trunk"], "every": 140 },
+    { "image": "signs/no-horn.svg", "roads": ["secondary", "residential"], "every": 210 },
+    { "image": "signs/no-parking.svg", "roads": ["secondary", "trunk"], "every": 170 },
+    { "image": "signs/school.svg", "roads": ["residential"], "every": 260 },
+    { "image": "signs/crossing.svg", "roads": ["secondary", "tertiary"], "every": 230 }
+  ],
+  "props": [
+    { "type": "rickshaw", "roads": ["residential", "living_street"], "every": 55 },
+    { "type": "cng", "roads": ["secondary", "residential", "tertiary"], "every": 95 }
+  ]
+}

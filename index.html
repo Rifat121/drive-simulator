@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Driving Simulation</title>
+    <script type="module" crossorigin src="./assets/index-C6vYykbx.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DADBkxy9.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <pre id="stats"></pre>
+      <button id="quality" type="button"></button>
+      <button id="sound" type="button"></button>
+      <div id="speed"></div>
+      <button id="camera" type="button"></button>
+      <button id="use" type="button" hidden></button>
+      <div id="message" role="status"></div>
+      <div id="help"></div>
+      <a id="credit" target="_blank" rel="noopener"></a>
+      <div id="loading">Loading…</div>
+    </div>
+    <div id="touch" hidden>
+      <div id="steer" aria-label="Steering"><div id="knob"></div></div>
+      <div id="joystick" aria-label="Walk" hidden><div id="stick"></div></div>
+      <div id="pedals">
+        <button id="horn" type="button">Horn</button>
+        <button data-pedal="reset">Reset</button>
+        <button data-pedal="brake">Brake</button>
+        <button data-pedal="gas">Gas</button>
+      </div>
+    </div>
+  </body>
+</html>
