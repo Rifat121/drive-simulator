@@ -30,3 +30,9 @@ No third-party models, textures or sounds yet: vehicles, person, rickshaws, CNGs
 - steps.mp3: https://bigsoundbank.com/footsteps-shoe-on-concrete-s0514.html (Joseph SARDIN)
 - street.mp3: https://bigsoundbank.com/little-parisian-street-s1713.html (Joseph SARDIN)
 - The rickshaw bell and tyre squeal are generated in code.
+
+## Detailed car (High graphics only)
+- public/models/concept.glb: CarConcept from https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+  (c) 2024 Darmstadt Graphics Group GmbH, Eric Chadwick for model and textures, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+  Changed in the game: the licence plate and steering emblem (logos) are not shown, glass is simplified, the indicator strip is unlit.
+- public/hdri/street_1k.hdr: "Afrikaans Church Exterior", https://polyhaven.com/a/afrikaans_church_exterior (CC0), used for the car's reflections.
