@@ -1,0 +1,169 @@
+{
+  "name": "USA: East Village, Manhattan",
+  "drivingSide": "right",
+  "attribution": {
+    "text": "© OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/copyright"
+  },
+  "colors": {
+    "sky": "#cfdde4",
+    "skyTop": "#5f93c7",
+    "footpath": "#a9a9a6",
+    "kerb": "#c9c9c6",
+    "ground": "#6f6d68",
+    "road": "#3c3e42",
+    "path": "#a39a88",
+    "line": "#e8c547",
+    "water": "#4f7f8c",
+    "park": "#5f8a4a"
+  },
+  "roads": {
+    "trunk": {
+      "width": 14,
+      "centerLine": true
+    },
+    "primary": {
+      "width": 16,
+      "centerLine": true
+    },
+    "secondary": {
+      "width": 14,
+      "centerLine": true
+    },
+    "tertiary": {
+      "width": 11,
+      "centerLine": true
+    },
+    "residential": {
+      "width": 10
+    },
+    "living_street": {
+      "width": 6
+    },
+    "service": {
+      "width": 4
+    },
+    "path": {
+      "width": 2
+    },
+    "default": {
+      "width": 6
+    }
+  },
+  "buildings": {
+    "floorHeight": 3.1,
+    "levels": [
+      4,
+      7
+    ],
+    "rooftopTanks": 0.6,
+    "styles": [
+      {
+        "texture": "../bangladesh/textures/facade-cream.svg",
+        "bayWidth": 3.4,
+        "roof": "#9d958a"
+      },
+      {
+        "texture": "../bangladesh/textures/facade-brick.svg",
+        "bayWidth": 3.2,
+        "roof": "#87766c"
+      },
+      {
+        "texture": "../bangladesh/textures/facade-white.svg",
+        "bayWidth": 3.6,
+        "roof": "#a8a8a4"
+      }
+    ]
+  },
+  "footpaths": [
+    "trunk",
+    "primary",
+    "secondary",
+    "tertiary",
+    "residential",
+    "living_street"
+  ],
+  "shops": {
+    "texture": "textures/shops.svg",
+    "count": 4,
+    "share": 0.6
+  },
+  "trees": {
+    "roads": [
+      "secondary",
+      "tertiary",
+      "residential"
+    ],
+    "every": 26,
+    "types": [
+      "broadleaf",
+      "broadleaf",
+      "palm"
+    ],
+    "parkSpacing": 13
+  },
+  "lamps": {
+    "roads": [
+      "trunk",
+      "primary",
+      "secondary",
+      "tertiary"
+    ],
+    "every": 45
+  },
+  "drains": [],
+  "traffic": {
+    "roads": [
+      "trunk",
+      "primary",
+      "secondary",
+      "tertiary",
+      "residential",
+      "living_street"
+    ],
+    "mix": {
+      "car": 78,
+      "bike": 14,
+      "bus": 8
+    }
+  },
+  "lights": {
+    "major": [
+      "trunk",
+      "primary",
+      "secondary",
+      "tertiary"
+    ],
+    "max": 8,
+    "spacing": 110
+  },
+  "signs": [
+    {
+      "image": "signs/speed-25.svg",
+      "roads": [
+        "secondary",
+        "tertiary",
+        "primary"
+      ],
+      "every": 140
+    },
+    {
+      "image": "../bangladesh/signs/no-parking.svg",
+      "roads": [
+        "secondary",
+        "primary"
+      ],
+      "every": 170
+    },
+    {
+      "image": "../bangladesh/signs/crossing.svg",
+      "roads": [
+        "secondary",
+        "tertiary"
+      ],
+      "every": 200
+    }
+  ],
+  "props": [],
+  "streetClutter": 0
+}

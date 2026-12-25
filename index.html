@@ -4,8 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
     <title>Driving Simulation</title>
-    <script type="module" crossorigin src="./assets/index-B4-AGHMW.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Cy_uNN6v.css">
+    <script type="module" crossorigin src="./assets/index-CCE9rHU3.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-LRCQu2b1.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -14,6 +14,22 @@
       <pre id="stats" hidden></pre>
       <button id="quality" type="button"></button>
       <button id="sound" type="button"></button>
+      <button id="race" type="button" hidden>Race</button>
+      <select id="place" aria-label="Map">
+        <option value="bangladesh">Dhaka</option>
+        <option value="chattogram">Chattogram</option>
+        <option value="manhattan">Manhattan</option>
+      </select>
+      <canvas id="minimap" aria-label="Map"></canvas>
+      <div id="race-info" hidden></div>
+      <div id="banner" role="status" hidden></div>
+      <div id="confetti" aria-hidden="true"></div>
+      <div id="result" role="dialog" aria-labelledby="result-text" hidden>
+        <div id="winner" hidden><span>🏆</span>WINNER!</div>
+        <p id="result-text"></p>
+        <button id="again" type="button">Try again</button>
+        <button id="leave" type="button">Leave</button>
+      </div>
       <div id="speed"></div>
       <button id="camera" type="button"></button>
       <button id="use" type="button" hidden></button>

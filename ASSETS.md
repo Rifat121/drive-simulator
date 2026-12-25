@@ -36,3 +36,8 @@ No third-party models, textures or sounds yet: vehicles, person, rickshaws, CNGs
   (c) 2024 Darmstadt Graphics Group GmbH, Eric Chadwick for model and textures, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
   Changed in the game: the licence plate and steering emblem (logos) are not shown, glass is simplified, the indicator strip is unlit.
 - public/hdri/street_1k.hdr: "Afrikaans Church Exterior", https://polyhaven.com/a/afrikaans_church_exterior (CC0), used for the car's reflections.
+
+## Maps added later
+- public/maps/chattogram (Agrabad, bbox 22.3225,91.8065,22.3315,91.8153) and public/maps/manhattan (East Village, bbox 40.7225,-73.9900,40.7315,-73.9793):
+  index.json and chunks/ from OpenStreetMap, (c) OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright).
+  Their config.json, signs and shop fronts are original to this project (CC0).

@@ -1,0 +1,3 @@
+index.json and chunks/ are derived from OpenStreetMap data, (c) OpenStreetMap contributors,
+available under the Open Database Licence (ODbL) 1.0: https://www.openstreetmap.org/copyright
+config.json, signs/ and textures/ are original to this project (CC0).
