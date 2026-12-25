@@ -4,8 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
     <title>Driving Simulation</title>
-    <script type="module" crossorigin src="./assets/index-vrSLnvUX.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-C8lDceHn.css">
+    <script type="module" crossorigin src="./assets/index-PtKWiiB9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C6XbwDcj.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -19,6 +19,10 @@
       <button id="use" type="button" hidden></button>
       <div id="message" role="status"></div>
       <div id="help"></div>
+      <div id="rotate" role="status">
+        <span>⟳ Rotate your phone for a better view</span>
+        <button type="button" aria-label="Dismiss" onclick="this.parentElement.remove()">✕</button>
+      </div>
       <a id="credit" target="_blank" rel="noopener"></a>
       <div id="loading">Loading…</div>
     </div>
